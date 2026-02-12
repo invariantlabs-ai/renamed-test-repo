@@ -1,3 +1,3 @@
 # test-repo
 
-A test repository.
+A test repository for experimenting with GitHub releases.
